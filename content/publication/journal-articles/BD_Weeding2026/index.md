@@ -17,7 +17,7 @@ publishDate: "2026-11-18T01:00:00Z"
 publication_types: ["1"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Computers and Electronics in Agriculture (submitted)"
+publication: "Computers and Electronics in Agriculture (under review)"
 
 # abstract: 
 # links:
