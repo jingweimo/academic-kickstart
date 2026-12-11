@@ -4,11 +4,11 @@ title: "Quantitative Evaluation of Apple Rotation and Surface Presentation on a 
 authors:
 - Yuyuan Tian
 - Y. Lu
-date: "2026-09-30"
+date: "2026-11-30"
 # doi: https://doi.org/10.1016/j.atech.2026.102512
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2026-09-30T00:00:00Z"
+publishDate: "2026-11-30T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -17,7 +17,7 @@ publishDate: "2026-09-30T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Measurement: Sensors (submitted)"
+publication: "Measurement: Sensors (under review)"
 
 
 # abstract: 
