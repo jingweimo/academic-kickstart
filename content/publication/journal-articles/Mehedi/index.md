@@ -1,5 +1,5 @@
 ---
-title: "AquaPick: Intelligent Vision-Guided Robotic Handling of Deformable Catfish Fillets for Automated Individual Quick Freezing Processing "
+title: "AquaPick: Intelligent Vision-Guided Robotic Handling of Deformable Catfish Fillets for Automated Individual Quick Freezing Processing"
 
 authors:
 - Mehedi Hasan
