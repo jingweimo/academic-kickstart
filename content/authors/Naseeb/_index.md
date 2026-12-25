@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Naseeb Singh (postdoc, 04/2025 - 05/2026)
+title: Naseeb Singh (Postdoc, 04/2025 - 05/2026)
 name: Naseeb Singh
 
 # Username (this should match the folder name)
