@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Krishna Chaitanya Ginne (Research Assistant, 2024)
+title: Krishna Chaitanya Ginne (Professional Aide, 2024)
 name: Krishna Chaitanya Ginne
 
 # Username (this should match the folder name)
