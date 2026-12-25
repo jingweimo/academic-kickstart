@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Boyang Deng
+title: Boyang Deng (Graduated PhD student, 2023 - 2026)
 name: Boyang Deng
 
 # Username (this should match the folder name)
@@ -72,6 +72,6 @@ email: "mailto:dengboy1@msu.edu"
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
- - Graduate Assistants
+ - Alumni 
 # - Visitors
 ---
