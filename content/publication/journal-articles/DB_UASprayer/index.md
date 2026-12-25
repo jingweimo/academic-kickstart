@@ -2,7 +2,7 @@
 title: "Dye-Based Field Evaluation of an Integrated High-Precision Smart Sprayer for Weed Control in Vegetables"
 
 authors:
-- B. Deng
+- Boyang Deng
 - Y. Lu
 - Mark Siemens
 - Daniel Brainard
