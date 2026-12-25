@@ -1,7 +1,7 @@
 ---
 title: "Improvements and Evaluation of A Smart Sprayer Prototype for Weed Control in Vegetable Crops"
 authors: 
-- B. Deng
+- Boyang Deng
 - Y. Lu
 - Daniel Brainard
 date: "2026-01-16"
