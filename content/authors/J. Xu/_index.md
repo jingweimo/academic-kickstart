@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Jiajun Xu (postdoc, 10/2023 - 09/2025)
+title: Jiajun Xu (Postdoc, 10/2023 - 09/2025)
 name: Jiajun Xu
 
 # Username (this should match the folder name)
