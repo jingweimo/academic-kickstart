@@ -1,7 +1,7 @@
 ---
 title: "Development and Field Evaluation of a High-Resolution Smart Sprayer for Precision Weed Control in Lettuce Using WeedZap"
 authors: 
-- B. Deng
+- Boyang Deng
 - Y. Lu
 - Daniel Brainard
 date: "2026-12-10"
