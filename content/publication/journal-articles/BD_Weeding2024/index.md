@@ -1,7 +1,7 @@
 ---
 title: "Development and Preliminary Evaluation of a Machine Vision-Guided Smart Sprayer Prototype towards Precision Vegetable Weeding"
 authors: 
-- B. Deng
+- Boyang Deng
 - Y. Lu
 - Daniel Brainard
 date: "2025-11-24"
