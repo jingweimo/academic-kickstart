@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Jiaxu Cai (graduate student, 2023-2024)
+title: Jiaxu Cai (Graduated MS student, 2023-2024)
 name: Jiaxu Cai
 
 # Username (this should match the folder name)
