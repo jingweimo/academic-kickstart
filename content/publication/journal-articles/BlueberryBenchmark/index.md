@@ -3,7 +3,7 @@ title: "A Comparative Benchmark of Real-time Detectors for Canopy Image-Based Bl
 authors: 
 - X. Mu
 - Y. Lu
-- B. Deng
+- Boyang Deng
 date: "2026-07-02"
 doi: "https://doi.org/10.3390/s26144373"
 
