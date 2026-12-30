@@ -4,11 +4,11 @@ title: "Preliminary Evaluation of 3D Machine Vision for Online Inspection and Qu
 authors:
 - Zhikun Kong
 - Y. Lu
-date: "2026-09-09"
+date: "2026-12-30"
 # doi: https://doi.org/10.1016/j.compag.2025.110744
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2026-09-09T00:00:00Z"
+publishDate: "2026-12-30T00:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -17,7 +17,7 @@ publishDate: "2026-09-09T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Smart Agriculture Journal (under review)"
+publication: "Smart Agriculture Journal (in press)"
 
 
 # abstract: 
