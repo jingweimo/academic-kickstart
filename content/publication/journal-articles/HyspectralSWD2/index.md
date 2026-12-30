@@ -1,15 +1,15 @@
 ---
 title: "Bush-Level, In-Orchard Proximal Hyperspectral Imaging for Detection and Severity Assessment of Spotted-Wing Drosophila Infestation in Blueberries"
 authors: 
-- X. Mu
+- Xinyang Mu
 - Y. Lu
 - Steven Van Timmeren
 - Rufus Isaacs
-# date: "2026-11-07"
+date: "2026-12-30"
 # doi: "https://doi.org/10.1016/j.agrcom.2025.100096"
 
 # Schedule page publish date (NOT publication's date).
-publishDate: "2026-11-07T01:00:00Z"
+publishDate: "2026-12-30T01:00:00Z"
 
 # Publication type.
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
@@ -18,7 +18,7 @@ publishDate: "2026-11-07T01:00:00Z"
 publication_types: ["1"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Smart Agricultural Technology (under review)"
+publication: "Smart Agricultural Technology (in press)"
 
 # abstract: 
 # links:
