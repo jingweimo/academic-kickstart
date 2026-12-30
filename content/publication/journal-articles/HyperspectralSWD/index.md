@@ -1,7 +1,7 @@
 ---
 title: "Non-destructive Detection of Spotted Wing Drosophila Infestation in Blueberries Using Hyperspectral Imaging"
 authors: 
-- X. Mu
+- Xinyang Mu
 - Y. Lu
 # date: "2025-07-07"
 doi: "https://doi.org/10.1016/j.agrcom.2025.100096"
