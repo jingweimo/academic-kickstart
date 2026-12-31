@@ -18,7 +18,7 @@ publishDate: "2026-12-30T01:00:00Z"
 publication_types: ["1"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Smart Agricultural Technology (in press)"
+publication: "Smart Agricultural Technology, 102896 (in press)"
 
 # abstract: 
 # links:
