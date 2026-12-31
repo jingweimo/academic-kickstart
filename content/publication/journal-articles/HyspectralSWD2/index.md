@@ -6,7 +6,7 @@ authors:
 - Steven Van Timmeren
 - Rufus Isaacs
 date: "2026-12-30"
-# doi: "https://doi.org/10.1016/j.agrcom.2025.100096"
+doi: "https://doi.org/10.1016/j.atech.2026.102896"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: "2026-12-30T01:00:00Z"
@@ -22,7 +22,7 @@ publication: "Smart Agricultural Technology (in press)"
 
 # abstract: 
 # links:
-url_pdf: https://elibrary.asabe.org/abstract.asp?aid=56129
+url_pdf: https://www.sciencedirect.com/science/article/pii/S2772375526011196?via%3Dihub
 # url_dataset: https://zenodo.org/records/11200576
 # url_code: https://github.com/vicdxxx/Blueberry-Defect-Detection-by-Hyperspectral-Imaging
 
