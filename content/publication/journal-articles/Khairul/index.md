@@ -1,5 +1,5 @@
 ---
-title: "Multi-Speed Field Evaluation of a Semi-Autonomous Precision Sprayer for Weed Control in Vegetable Crops "
+title: "Multi-Speed Field Evaluation of a Vision-Guided Precision Sprayer in Radish: Speed-Dependent Losses from Detection to Spray Actuation"
 
 authors:
 - Md Khairul Islam
@@ -20,7 +20,7 @@ publishDate: "2026-10-21T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Smart Agricultural Technology (under review)"
+publication: "AgriEngineering (under review)"
 
 
 # abstract: 
