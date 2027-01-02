@@ -20,7 +20,7 @@ publishDate: "2026-10-21T00:00:00Z"
 publication_types: ["2"]
 
 # Publication name and optional abbreviated publication name.
-publication: "AgriEngineering (under review)"
+publication: "AgriEngineering (submitted)"
 
 
 # abstract: 
